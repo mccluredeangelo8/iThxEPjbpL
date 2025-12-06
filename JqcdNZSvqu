@@ -1,0 +1,13 @@
+```python
+import random
+
+list_numbers = []
+
+for i in range(10):
+    list_numbers.append(random.randint(1, 100))
+
+even_numbers = [num for num in list_numbers if num % 2 == 0]
+
+print("List of random numbers:", list_numbers)
+print("Even numbers in the list:", even_numbers)
+```
